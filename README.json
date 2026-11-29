@@ -247,7 +247,7 @@
                 "open_issues": 127,
                 "owner": "Morganamilo",
                 "repo": "paru",
-                "stars": 9129,
+                "stars": 9134,
                 "topics": [
                   "arch",
                   "archlinux",
@@ -275,7 +275,7 @@
                 "language": "Haskell",
                 "license": "GPL-3.0",
                 "last_commit": "2026-02-05T18:24:38Z",
-                "open_issues": 67,
+                "open_issues": 68,
                 "owner": "fosskers",
                 "repo": "aura",
                 "stars": 1921,
@@ -699,7 +699,7 @@
             "open_issues": 65,
             "owner": "fsquillace",
             "repo": "junest",
-            "stars": 2233,
+            "stars": 2234,
             "topics": [
               "arch-linux",
               "archlinux",
@@ -726,7 +726,7 @@
             "id": 219217453,
             "language": "Go Template",
             "license": "MIT",
-            "last_commit": "2026-11-28T03:10:03Z",
+            "last_commit": "2026-11-28T04:34:34Z",
             "open_issues": 2,
             "owner": "ulises-jeremias",
             "repo": "dotfiles",
@@ -832,7 +832,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T04:09:39.678Z",
+    "last_updated": "2026-11-29T03:11:44.927Z",
     "original_repository_info": {
       "archived": false,
       "description": ":sunglasses: A complete list of Arch-based projects",
