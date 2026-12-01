@@ -138,7 +138,7 @@ This section tries to cover all these helpers, divided according to their functi
 
 ### Search and build
 
-* [Aurutils](https://github.com/AladW/aurutils) ⭐ 1,069 | 🐛 18 | 🌐 Shell | 📅 2026-11-29 (Bash) - Helper tools for the AUR.
+* [Aurutils](https://github.com/AladW/aurutils) ⭐ 1,069 | 🐛 19 | 🌐 Shell | 📅 2026-11-30 (Bash) - Helper tools for the AUR.
 * [RUA](https://github.com/vn971/rua) ⭐ 460 | 🐛 77 | 🌐 Rust | 📅 2026-11-16 (Rust) - Build tool for Arch Linux providing control, review and jailed build options.
 * [PKGBUILDer](https://github.com/Kwpolska/pkgbuilder) ⚠️ Archived (Python) - An AUR helper (and library) in Python 3.
 * [Bauerbill](https://xyne.archlinux.ca/projects/bauerbill/) (Python) - An extension of Powerpill with AUR and ABS support.
@@ -146,8 +146,8 @@ This section tries to cover all these helpers, divided according to their functi
 
 ### Pacman wrappers
 
-* [Yay](https://github.com/Jguer/yay) ⭐ 13,858 | 🐛 223 | 🌐 Go | 📅 2026-11-26 (Go) - Yet another Yogurt, an AUR Helper written in Go.
-* [Paru](https://github.com/Morganamilo/paru) ⭐ 9,137 | 🐛 128 | 🌐 Rust | 📅 2026-11-25 (Rust) - AUR helper with all needed modern wrapper features, created by a former developer of yay.
+* [Yay](https://github.com/Jguer/yay) ⭐ 13,863 | 🐛 225 | 🌐 Go | 📅 2026-11-26 (Go) - Yet another Yogurt, an AUR Helper written in Go.
+* [Paru](https://github.com/Morganamilo/paru) ⭐ 9,142 | 🐛 128 | 🌐 Rust | 📅 2026-11-25 (Rust) - AUR helper with all needed modern wrapper features, created by a former developer of yay.
 * [Aura](https://github.com/fosskers/aura) ⭐ 1,922 | 🐛 69 | 🌐 Haskell | 📅 2026-02-05 (Haskell) - A secure, multilingual package manager for Arch Linux and the AUR.
 * [pikaur](https://github.com/actionless/pikaur) ⭐ 957 | 🐛 51 | 🌐 Python | 📅 2026-10-12 (Python) - AUR helper with minimal dependencies. Review PKGBUILDs all in once, next build them all without user interaction.
 * [Trizen](https://github.com/trizen/trizen) ⭐ 821 | 🐛 54 | 🌐 Perl | 📅 2026-11-19 (Perl) - Lightweight AUR Package Manager.
@@ -188,7 +188,7 @@ This section tries to cover all these helpers, divided according to their functi
 > Projects linked to or inspired by Arch Linux that do not belong to any previous category.
 
 * [JuNest](https://github.com/fsquillace/junest) ⭐ 2,234 | 🐛 65 | 🌐 Shell | 📅 2024-10-12 - A lightweight Arch Linux-based distro that runs, without root privileges, upon any Linux distro.
-* [Dotfiles Generator](https://github.com/ulises-jeremias/dotfiles) ⭐ 136 | 🐛 2 | 🌐 Go Template | 📅 2026-11-28 - Dotfiles generator that allows quick configuration of different Window Managers and tools in multiple operating systems, including any Arch Linux-based distribution.
+* [Dotfiles Generator](https://github.com/ulises-jeremias/dotfiles) ⭐ 136 | 🐛 2 | 🌐 Go Template | 📅 2026-11-30 - Dotfiles generator that allows quick configuration of different Window Managers and tools in multiple operating systems, including any Arch Linux-based distribution.
 * [tarman](https://github.com/Alessandro-Salerno/tarman) ⭐ 44 | 🐛 0 | 🌐 C | 📅 2025-08-10 -  The portable, cross-platform, extensible, and simple package manager for tarballs (and others!).
 * [makepkg-optimize](https://github.com/ptr1337/makepkg-optimize) ⭐ 25 | 🐛 1 | 🌐 Shell | 📅 2026-02-07 - A collection of supplemental tidy, buildenv, and executable scripts for pacman which provide macros for several kinds of optimization in the build() and package() stages.
 * [archlinux/base](https://hub.docker.com/r/archlinux/base/) - A docker image based on Arch Linux.
@@ -254,7 +254,7 @@ Thanks goes to these wonderful people ([emoji key](https://allcontributors.org/d
 
 <!-- ALL-CONTRIBUTORS-LIST:END -->
 
-This project follows the [all-contributors](https://github.com/all-contributors/all-contributors) ⭐ 8,128 | 🐛 87 | 🌐 MDX | 📅 2026-11-30 specification. Contributions of any kind welcome!
+This project follows the [all-contributors](https://github.com/all-contributors/all-contributors) ⭐ 8,131 | 🐛 86 | 🌐 MDX | 📅 2026-12-01 specification. Contributions of any kind welcome!
 
 ## License
 
@@ -264,4 +264,4 @@ To the extent possible under law, Panda Foss has waived all copyright and relate
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-30._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-01._

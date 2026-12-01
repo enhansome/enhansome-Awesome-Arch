@@ -127,8 +127,8 @@
                 "id": 52808873,
                 "language": "Shell",
                 "license": "ISC",
-                "last_commit": "2026-11-29T20:33:41Z",
-                "open_issues": 18,
+                "last_commit": "2026-11-30T22:12:27Z",
+                "open_issues": 19,
                 "owner": "aurutils",
                 "repo": "aurutils",
                 "stars": 1069,
@@ -211,10 +211,10 @@
                 "language": "Go",
                 "license": "GPL-3.0",
                 "last_commit": "2026-11-26T11:12:58Z",
-                "open_issues": 223,
+                "open_issues": 225,
                 "owner": "Jguer",
                 "repo": "yay",
-                "stars": 13858,
+                "stars": 13863,
                 "topics": [
                   "archlinux",
                   "aur",
@@ -247,7 +247,7 @@
                 "open_issues": 128,
                 "owner": "Morganamilo",
                 "repo": "paru",
-                "stars": 9137,
+                "stars": 9142,
                 "topics": [
                   "arch",
                   "archlinux",
@@ -726,7 +726,7 @@
             "id": 219217453,
             "language": "Go Template",
             "license": "MIT",
-            "last_commit": "2026-11-28T04:34:34Z",
+            "last_commit": "2026-11-30T11:53:03Z",
             "open_issues": 2,
             "owner": "ulises-jeremias",
             "repo": "dotfiles",
@@ -832,7 +832,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-30T03:39:58.238Z",
+    "last_updated": "2026-12-01T11:07:57.767Z",
     "original_repository_info": {
       "archived": false,
       "description": ":sunglasses: A complete list of Arch-based projects",
@@ -844,7 +844,7 @@
       "open_issues": 4,
       "owner": "PandaFoss",
       "repo": "Awesome-Arch",
-      "stars": 601,
+      "stars": 602,
       "topics": [
         "arch-linux",
         "awesome",
