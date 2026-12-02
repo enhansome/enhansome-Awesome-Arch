@@ -131,7 +131,7 @@
                 "open_issues": 19,
                 "owner": "aurutils",
                 "repo": "aurutils",
-                "stars": 1069,
+                "stars": 1068,
                 "topics": [
                   "archlinux",
                   "aur",
@@ -211,10 +211,10 @@
                 "language": "Go",
                 "license": "GPL-3.0",
                 "last_commit": "2026-11-26T11:12:58Z",
-                "open_issues": 225,
+                "open_issues": 230,
                 "owner": "Jguer",
                 "repo": "yay",
-                "stars": 13863,
+                "stars": 13862,
                 "topics": [
                   "archlinux",
                   "aur",
@@ -243,11 +243,11 @@
                 "id": 285393031,
                 "language": "Rust",
                 "license": "GPL-3.0",
-                "last_commit": "2026-11-25T21:21:15Z",
-                "open_issues": 128,
+                "last_commit": "2026-12-01T20:02:32Z",
+                "open_issues": 127,
                 "owner": "Morganamilo",
                 "repo": "paru",
-                "stars": 9142,
+                "stars": 9146,
                 "topics": [
                   "arch",
                   "archlinux",
@@ -832,7 +832,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T11:07:57.767Z",
+    "last_updated": "2026-12-02T17:47:06.071Z",
     "original_repository_info": {
       "archived": false,
       "description": ":sunglasses: A complete list of Arch-based projects",
